@@ -8,9 +8,6 @@ local SoundService       = game:GetService("SoundService")
 local TweenService       = game:GetService("TweenService")
 local TextChatService    = game:GetService("TextChatService")
 local PathfindingService = game:GetService("PathfindingService")
-local Debris             = game:GetService("Debris")
-local UserInputService   = game:GetService("UserInputService")
-
 local LocalPlayer = Players.LocalPlayer
 
 local Trove         = require(ReplicatedStorage.Packages.Trove)
@@ -33,7 +30,6 @@ local AnimalModels  = ReplicatedStorage.Models.Animals
 local AnimalAnims   = ReplicatedStorage.Animations.Animals
 local SoundsAnimals = ReplicatedStorage:WaitForChild("Sounds"):WaitForChild("Animals")
 local Synchronizer = require(ReplicatedStorage.Packages.Synchronizer)
-local StarterGui = game:GetService("StarterGui")
 
 -- =====================
 -- LIVEBOARD SETUP
@@ -41001,7 +40997,7 @@ local function notify(title, text)
         Title = title,
         Content = text,
         Duration = 5,
-        Image = 126339017784233,
+        Image = 109390486330089,
     })
 end
 
